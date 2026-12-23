@@ -59,6 +59,7 @@
 
     <!-- HERO -->
     <section class="hero">
+      <div class="hero__photo"><img src="/assets/fotos/hero.webp" width="1300" height="1716" alt="Jugador de pádel en pleno punto durante un torneo de Pakapa" fetchpriority="high"></div>
       <div class="hero__bg">
         <div class="hero__grid"></div>
         <div class="hero__glow hero__glow--1"></div>
@@ -104,7 +105,7 @@
           </div>
         </div>
         </div>
-        <div class="hero__photo"><img src="/assets/portada-providencia.jpg" width="1400" height="933" alt="Equipo de Pakapa coordinando con jugadores en cancha" fetchpriority="high"></div>
+        
       </div>
     </section>
 
@@ -125,14 +126,17 @@
 
     <!-- SERVICIOS -->
     <section id="servicios" class="section">
-      <div class="wrap">
+      <div class="wrap services">
+        <div class="services__side">
         <div class="section__header">
-          <span class="section__label">Servicios</span>
           <h2>Lo esencial.<br>Sin complicaciones.</h2>
         </div>
 
+        <img src="/assets/portada-providencia.jpg" width="1400" height="933" loading="lazy" alt="Equipo de Pakapa coordinando con jugadores en cancha">
+        </div>
+        <div>
         <div class="services-grid">
-          <div class="service-card service-card--featured">
+          <div class="service-card">
             <div class="service-card__icon">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="m9 12 2 2 4-4"/></svg>
             </div>
@@ -192,6 +196,7 @@
             <span class="pricing-desc">Mixtos · Femeniles · Infantiles</span>
           </div>
         </div>
+        </div>
       </div>
     </section>
 
@@ -199,7 +204,6 @@
     <section id="colaboraciones" class="section section--dark">
       <div class="wrap">
         <div class="section__header section__header--center">
-          <span class="section__label">Colaboraciones</span>
           <h2>Clubes que confían en nosotros</h2>
         </div>
         <div class="partners">
@@ -220,7 +224,6 @@
     <section id="proceso" class="section">
       <div class="wrap">
         <div class="section__header">
-          <span class="section__label">Proceso</span>
           <h2>Cómo trabajamos</h2>
         </div>
         <div class="process">
@@ -263,7 +266,6 @@
     <section id="nosotros" class="section section--dark">
       <div class="wrap about">
         <div class="about__text">
-          <span class="section__label">Nosotros</span>
           <h2>Pakapa nace de la necesidad de hacer las cosas bien.</h2>
           <p>
             Después de ver torneos mal organizados, tiempos mal manejados
@@ -288,17 +290,24 @@
 
     <!-- GALERÍA -->
     <section class="section" id="galeria">
-      <div class="wrap gallery-cta">
-        <img src="/assets/portada-providencia.jpg" width="1400" height="933" loading="lazy" alt="Jugadores en el Torneo Providencia FC 2026">
-        <div>
-          <span class="section__label">Galería</span>
-          <h2>¿Jugaste con nosotros? Busca tus fotos</h2>
-          <p>+5,400 fotos del Torneo Providencia FC, organizadas por día y con descarga gratuita.</p>
-          <div class="hero__actions">
-            <a href="/fotos/" class="btn btn--primary">Ver fotos del torneo</a>
-            <a href="https://www.instagram.com/pakapa_mx/" target="_blank" rel="noopener" class="btn btn--ghost">@pakapa_mx en Instagram</a>
+      <div class="wrap">
+        <div class="gallery-head">
+          <div>
+            <h2>¿Jugaste con nosotros?<br>Busca tus fotos</h2>
+            <p>+5,400 fotos del Torneo Providencia FC, por día y con descarga gratuita.</p>
+          </div>
+          <div class="gallery-head__cta">
+            <a href="/fotos/" class="btn btn--primary">Ver todas las fotos</a>
+            <a href="https://www.instagram.com/pakapa_mx/" target="_blank" rel="noopener" class="btn btn--ghost">@pakapa_mx</a>
           </div>
         </div>
+      </div>
+      <div class="mosaic">
+          <a href="/fotos/"><img src="/assets/fotos/remate.webp" width="760" height="855" loading="lazy" alt="Jugador preparando un remate"></a>
+          <a href="/fotos/"><img src="/assets/fotos/saludo.webp" width="760" height="855" loading="lazy" alt="Jugadores saludándose en la red"></a>
+          <a href="/fotos/"><img src="/assets/fotos/volea.webp" width="760" height="855" loading="lazy" alt="Jugador golpeando en el aire"></a>
+          <a href="/fotos/"><img src="/assets/fotos/pareja.webp" width="760" height="855" loading="lazy" alt="Pareja esperando la bola"></a>
+          <a href="/fotos/"><img src="/assets/fotos/choque.webp" width="760" height="855" loading="lazy" alt="Compañeros chocando las manos frente al público"></a>
       </div>
     </section>
 
@@ -306,7 +315,6 @@
     <section id="contacto" class="section section--contact">
       <div class="wrap contact">
         <div class="contact__inner">
-          <span class="section__label">Contacto</span>
           <h2>¿Quieres operar<br>un torneo con nosotros?</h2>
           <p>Cuéntanos sede, fechas y categorías. Te cotizamos rápido.</p>
           <a href="https://wa.me/523315181706?text=Hola%20Pakapa,%20quiero%20cotizar%20un%20torneo."
