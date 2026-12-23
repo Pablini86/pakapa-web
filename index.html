@@ -6,10 +6,10 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>PAKAPA | Gestión de Torneos de Pádel</title>
   <meta name="description" content="Operamos torneos de pádel con orden, ritmo y cero fricción. Gestión profesional para clubes y marcas en Guadalajara." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" href="/assets/fonts/barlow-condensed-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="canonical" href="https://www.pakapa.mx/" />
+  <meta name="theme-color" content="#0C0F0E" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PAKAPA" />
   <meta property="og:locale" content="es_MX" />
@@ -20,23 +20,26 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PAKAPA","url":"https://www.pakapa.mx/","logo":"https://www.pakapa.mx/assets/logo2.png","telephone":"+523315181706","areaServed":"Guadalajara, Jalisco","sameAs":["https://www.instagram.com/pakapa_mx/"]}</script>
 </head>
 <body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
+  <span id="top"></span>
   <header class="header" id="header">
     <div class="wrap header__inner">
       <a href="#top" class="brand">
-        <img src="assets/logo2.png" alt="PAKAPA" class="brand__logo">
+        <img src="/assets/logo2.png" alt="PAKAPA" class="brand__logo" width="137" height="36">
       </a>
       <nav class="nav">
         <a href="#servicios">Servicios</a>
         <a href="#proceso">Proceso</a>
         <a href="#colaboraciones">Colaboraciones</a>
-        <a href="torneos.html">Torneos</a>
+        <a href="/torneos/">Torneos</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#contacto" class="nav__cta">Cotizar</a>
       </nav>
-      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+      <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-expanded="false" aria-controls="mobileNav">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -44,15 +47,15 @@
 
   <!-- MOBILE NAV -->
   <div class="mobile-nav" id="mobileNav">
-    <a href="#servicios" onclick="closeMobileNav()">Servicios</a>
-    <a href="#proceso" onclick="closeMobileNav()">Proceso</a>
-    <a href="#colaboraciones" onclick="closeMobileNav()">Colaboraciones</a>
-    <a href="torneos.html" onclick="closeMobileNav()">Torneos</a>
-    <a href="#nosotros" onclick="closeMobileNav()">Nosotros</a>
-    <a href="#contacto" class="mobile-nav__cta" onclick="closeMobileNav()">Cotizar</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proceso">Proceso</a>
+    <a href="#colaboraciones">Colaboraciones</a>
+    <a href="/torneos/">Torneos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto" class="mobile-nav__cta">Cotizar</a>
   </div>
 
-  <main id="top">
+  <main id="contenido">
 
     <!-- HERO -->
     <section class="hero">
@@ -62,6 +65,7 @@
         <div class="hero__glow hero__glow--2"></div>
       </div>
       <div class="wrap hero__inner">
+        <div class="hero__copy">
         <div class="hero__badge">
           <span class="badge-dot"></span>
           Operador de torneos · Pádel · GDL
@@ -77,7 +81,7 @@
         </p>
         <div class="hero__actions">
           <a href="https://wa.me/523315181706?text=Hola%20Pakapa,%20quiero%20cotizar%20un%20torneo."
-             target="_blank" class="btn btn--primary">
+             target="_blank" rel="noopener" class="btn btn--primary">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             Cotizar por WhatsApp
           </a>
@@ -99,6 +103,23 @@
             <span>Mixtos, femeniles, infantiles</span>
           </div>
         </div>
+        </div>
+        <div class="hero__photo"><img src="/assets/portada-providencia.jpg" width="1400" height="933" alt="Equipo de Pakapa coordinando con jugadores en cancha" fetchpriority="high"></div>
+      </div>
+    </section>
+
+    <!-- PRÓXIMO TORNEO (se oculta solo al terminar) -->
+    <section class="next" data-hasta="2027-02-21T00:00:00-06:00" aria-labelledby="nextTitulo">
+      <div class="wrap next__inner">
+        <div class="next__date" aria-hidden="true"><strong>10–20</strong><span>Feb 2027</span></div>
+        <div class="next__body">
+          <span class="section__label">Próximo torneo</span>
+          <h2 id="nextTitulo">2do Torneo Anual Providencia</h2>
+          <p>Club Providencia FC · +$150,000 en premios · <span data-hasta="2027-01-01T00:00:00-06:00">$890 por persona hasta el 31 de diciembre</span><span data-desde="2027-01-01T00:00:00-06:00" hidden>$980 por persona</span></p>
+          <p class="promo" data-hasta="2027-02-06T00:00:00-06:00"><strong>30% de descuento</strong> en tu segunda categoría</p>
+        </div>
+        <a class="btn btn--primary btn--large" href="/torneos/#inscripcion" data-hasta="2027-02-06T00:00:00-06:00">Inscribirme</a>
+        <a class="btn btn--ghost" href="/torneos/" data-desde="2027-02-06T00:00:00-06:00" hidden>Ver torneo</a>
       </div>
     </section>
 
@@ -183,13 +204,13 @@
         </div>
         <div class="partners">
           <div class="partner-card">
-            <img src="assets/partners/cup.png" alt="CUP">
+            <img src="/assets/partners/cup.png" alt="CUP" loading="lazy">
           </div>
           <div class="partner-card">
-            <img src="assets/partners/factory.png" alt="Factory Pádel">
+            <img src="/assets/partners/factory.png" alt="Factory Pádel" loading="lazy">
           </div>
           <div class="partner-card">
-            <img src="assets/partners/providencia.png" alt="Providencia FC">
+            <img src="/assets/partners/providencia.png" alt="Providencia FC" loading="lazy">
           </div>
         </div>
       </div>
@@ -259,47 +280,25 @@
           </blockquote>
         </div>
         <div class="about__gallery">
-          <img src="assets/team/01.JPEG" alt="Equipo PAKAPA" onerror="this.style.display='none'">
-          <img src="assets/team/02.JPEG" alt="Operación PAKAPA" onerror="this.style.display='none'">
+          <img src="/assets/team/01.JPEG" alt="Equipo PAKAPA" loading="lazy">
+          <img src="/assets/team/02.JPEG" alt="Operación PAKAPA" loading="lazy">
         </div>
       </div>
     </section>
 
-    <!-- INSTAGRAM -->
-    <section class="section">
-      <div class="wrap">
-        <div class="section__header section__header--center">
-          <span class="section__label">Instagram</span>
-          <h2>Mira lo que hacemos</h2>
-          <p class="section__sub">
-            <a href="https://www.instagram.com/pakapa_mx/" target="_blank" class="ig-link">@pakapa_mx</a>
-          </p>
+    <!-- GALERÍA -->
+    <section class="section" id="galeria">
+      <div class="wrap gallery-cta">
+        <img src="/assets/portada-providencia.jpg" width="1400" height="933" loading="lazy" alt="Jugadores en el Torneo Providencia FC 2026">
+        <div>
+          <span class="section__label">Galería</span>
+          <h2>¿Jugaste con nosotros? Busca tus fotos</h2>
+          <p>+5,400 fotos del Torneo Providencia FC, organizadas por día y con descarga gratuita.</p>
+          <div class="hero__actions">
+            <a href="/fotos/" class="btn btn--primary">Ver fotos del torneo</a>
+            <a href="https://www.instagram.com/pakapa_mx/" target="_blank" rel="noopener" class="btn btn--ghost">@pakapa_mx en Instagram</a>
+          </div>
         </div>
-        <div class="ig-embed">
-          <blockquote class="instagram-media"
-            data-instgrm-permalink="https://www.instagram.com/pakapa_mx/"
-            data-instgrm-version="14"
-            style="background:transparent; border:0; margin:0 auto; max-width:980px; width:100%;">
-          </blockquote>
-        </div>
-        <div style="text-align:center; margin-top:24px;">
-          <a class="btn btn--ghost" href="https://www.instagram.com/pakapa_mx/" target="_blank">Ver perfil completo</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOTOS CTA -->
-    <section class="section section--dark">
-      <div class="wrap" style="text-align:center;">
-        <span class="section__label">Galería</span>
-        <h2 style="margin-bottom:16px;">Torneo Providencia FC</h2>
-        <p style="color:var(--text-2);font-size:17px;margin-bottom:32px;max-width:500px;margin-left:auto;margin-right:auto;">
-          +5,400 fotos organizadas por día. Encuéntrate en cancha.
-        </p>
-        <a href="torneos.html" class="btn btn--primary btn--large">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
-          Ver fotos del torneo
-        </a>
       </div>
     </section>
 
@@ -311,7 +310,7 @@
           <h2>¿Quieres operar<br>un torneo con nosotros?</h2>
           <p>Cuéntanos sede, fechas y categorías. Te cotizamos rápido.</p>
           <a href="https://wa.me/523315181706?text=Hola%20Pakapa,%20quiero%20cotizar%20un%20torneo."
-             target="_blank" class="btn btn--primary btn--large">
+             target="_blank" rel="noopener" class="btn btn--primary btn--large">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             Escribir por WhatsApp
           </a>
@@ -325,49 +324,15 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="wrap footer__inner">
-      <img src="assets/logo2.png" alt="PAKAPA" class="footer__logo">
+      <img src="/assets/logo2.png" alt="PAKAPA" class="footer__logo" width="107" height="28">
       <p>© <span id="year"></span> PAKAPA · Gestión de eventos deportivos · Guadalajara, México</p>
       <div class="footer__links">
-        <a href="https://www.instagram.com/pakapa_mx/" target="_blank">Instagram</a>
-        <a href="https://wa.me/523315181706" target="_blank">WhatsApp</a>
+        <a href="https://www.instagram.com/pakapa_mx/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/523315181706" target="_blank" rel="noopener">WhatsApp</a>
       </div>
     </div>
   </footer>
 
-  <script async src="https://www.instagram.com/embed.js"></script>
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-
-    // Header scroll effect
-    const header = document.getElementById('header');
-    window.addEventListener('scroll', () => {
-      header.classList.toggle('scrolled', window.scrollY > 40);
-    });
-
-    // Mobile nav
-    const toggle = document.getElementById('navToggle');
-    const mobileNav = document.getElementById('mobileNav');
-    toggle.addEventListener('click', () => {
-      mobileNav.classList.toggle('open');
-      toggle.classList.toggle('open');
-    });
-    function closeMobileNav() {
-      mobileNav.classList.remove('open');
-      toggle.classList.remove('open');
-    }
-
-    // Animate on scroll
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.service-card, .process__step, .partner-card').forEach(el => {
-      el.classList.add('animate-in');
-      observer.observe(el);
-    });
-
-    if (window.instgrm && window.instgrm.Embeds) {
-      window.instgrm.Embeds.process();
-    }
-  </script>
+  <script src="/script.js"></script>
 </body>
 </html>
