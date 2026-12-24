@@ -855,3 +855,5 @@ section[id] { scroll-margin-top: 60px; }
   .section--contact { padding: 88px 0; }
 }
 @media(max-width: 480px) { .process { grid-template-columns: 1fr; } .partner-card { width: calc(50% - 10px); height: 120px; } }
+
+.next__link { color: #fff; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; display: inline-block; padding: 8px 0; }
